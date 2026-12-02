@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Florida
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Florida, United States, which global-law reads at `united-states/florida-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Florida, United States, which global-law reads at `united-states/florida/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Florida in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 265,408 decisions from 1957-07-22 to the end of the source (So.2d, So.3d).
